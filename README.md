@@ -9,14 +9,15 @@ PrivacyPages/
 ├── README.md
 └── petopia/                 # Petopia 应用
     ├── README.md
-    └── privacy-policy.md
+    ├── privacy-policy.md
+    └── technical-support.md
 ```
 
 ## 应用索引
 
-| 应用 | 目录 | 隐私政策 |
-|------|------|----------|
-| Petopia | [`petopia/`](./petopia/) | [privacy-policy.md](./petopia/privacy-policy.md) |
+| 应用 | 目录 | 隐私政策 | 技术支持 |
+|------|------|----------|----------|
+| Petopia | [`petopia/`](./petopia/) | [privacy-policy.md](./petopia/privacy-policy.md) | [technical-support.md](./petopia/technical-support.md) |
 
 ## 新增应用
 

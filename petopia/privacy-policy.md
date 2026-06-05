@@ -3,8 +3,6 @@
 **更新日期：** 2026年5月17日  
 **生效日期：** 2026年5月17日
 
-> 本文档与应用内 [`PrivacyPolicyView.swift`](https://github.com/AnonymousAn96/Petopia/blob/main/Petopia/settings/PrivacyPolicyView.swift) 保持一致。维护时请同步更新应用内源码与本文件。
-
 ---
 
 ## 一、运营主体与适用范围
